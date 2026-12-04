@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T08:57:41.140Z",
-  "startDate": "2026-11-03",
-  "endDate": "2026-11-30",
+  "generatedAt": "2026-12-04T08:17:20.335Z",
+  "startDate": "2026-11-04",
+  "endDate": "2026-12-01",
   "indexStatus": {
     "indexed": 23,
     "pending": 0,
@@ -33,7 +33,7 @@
       "impressions": 7,
       "ctr": 0,
       "position": 11.857142857142858,
-      "views": 25
+      "views": 24
     },
     {
       "url": "/کلاس-ها/برنامه-تغذیه.html",
@@ -42,7 +42,7 @@
       "impressions": 3,
       "ctr": 0,
       "position": 17.666666666666668,
-      "views": 4
+      "views": 2
     },
     {
       "url": "/کلاس-ها/کلاس-های-غیرحضوری-داخل-ایران.html",
@@ -60,7 +60,7 @@
       "impressions": 2,
       "ctr": 0,
       "position": 20,
-      "views": 3
+      "views": 2
     },
     {
       "url": "/گالری/تپه-های-رنگین-کمان.html",
@@ -69,7 +69,7 @@
       "impressions": 2,
       "ctr": 0,
       "position": 17,
-      "views": 2
+      "views": 1
     },
     {
       "url": "/گالری/مسابقه-10-کیلومتر-تهران-کلاب.html",
@@ -78,7 +78,7 @@
       "impressions": 5,
       "ctr": 0,
       "position": 12.6,
-      "views": 4
+      "views": 3
     },
     {
       "url": "/وبلاگ/آماده-سازی-ماراتن.html",
@@ -93,18 +93,18 @@
       "url": "/وبلاگ/درد-زانوی-دونده.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 17,
       "ctr": 0,
-      "position": 61.68421052631579,
+      "position": 62.23529411764706,
       "views": 18
     },
     {
       "url": "/وبلاگ/دویدن-در-هوای-آلوده.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 13,
       "ctr": 0,
-      "position": 8.785714285714285,
+      "position": 8.76923076923077,
       "views": 6
     },
     {
@@ -156,10 +156,10 @@
       "url": "/درباره-ما.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 18,
       "ctr": 0,
-      "position": 5.571428571428571,
-      "views": 3
+      "position": 6,
+      "views": 4
     },
     {
       "url": "/وبلاگ.html",
@@ -177,7 +177,7 @@
       "impressions": 10,
       "ctr": 0,
       "position": 4.2,
-      "views": 75
+      "views": 69
     },
     {
       "url": "/مربیان.html",
@@ -185,8 +185,8 @@
       "clicks": 3,
       "impressions": 32,
       "ctr": 0.09375,
-      "position": 7.40625,
-      "views": 22
+      "position": 8.0625,
+      "views": 19
     },
     {
       "url": "/گالری.html",
@@ -195,35 +195,28 @@
       "impressions": 20,
       "ctr": 0,
       "position": 6.25,
-      "views": 14
+      "views": 10
     },
     {
       "url": "/",
       "coverageState": "Submitted and indexed",
-      "clicks": 16,
-      "impressions": 55,
-      "ctr": 0.2909090909090909,
-      "position": 4.545454545454545,
-      "views": 258
+      "clicks": 14,
+      "impressions": 51,
+      "ctr": 0.27450980392156865,
+      "position": 4.686274509803921,
+      "views": 217
     },
     {
       "url": "/محاسبه-گر-پیس.html",
       "coverageState": "Submitted and indexed",
       "clicks": 2,
-      "impressions": 35,
-      "ctr": 0.05714285714285714,
-      "position": 6.285714285714286,
+      "impressions": 29,
+      "ctr": 0.06896551724137931,
+      "position": 6.724137931034483,
       "views": 9
     }
   ],
   "topQueries": [
-    {
-      "query": "iran run",
-      "clicks": 2,
-      "impressions": 3,
-      "ctr": 0.6666666666666666,
-      "position": 2
-    },
     {
       "query": "iran running",
       "clicks": 0,
@@ -241,9 +234,9 @@
     {
       "query": "زانوی دونده",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 14,
       "ctr": 0,
-      "position": 71.3125
+      "position": 73.35714285714286
     },
     {
       "query": "قبل دویدن چی بخوریم",
@@ -262,12 +255,6 @@
   ],
   "indexTasks": [],
   "daily": [
-    {
-      "date": "20261103",
-      "sessions": 15,
-      "activeUsers": 10,
-      "pageViews": 65
-    },
     {
       "date": "20261104",
       "sessions": 3,
@@ -417,16 +404,22 @@
       "sessions": 1,
       "activeUsers": 1,
       "pageViews": 3
+    },
+    {
+      "date": "20261201",
+      "sessions": 1,
+      "activeUsers": 1,
+      "pageViews": 6
     }
   ],
   "topPages": [
     {
       "path": "/index.html",
-      "views": 258
+      "views": 217
     },
     {
       "path": "/کلاس-ها.html",
-      "views": 75
+      "views": 69
     },
     {
       "path": "/وبلاگ.html",
@@ -434,11 +427,11 @@
     },
     {
       "path": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
-      "views": 25
+      "views": 24
     },
     {
       "path": "/مربیان.html",
-      "views": 22
+      "views": 19
     },
     {
       "path": "/وبلاگ/درد-زانوی-دونده.html",
@@ -457,36 +450,36 @@
       "views": 14
     },
     {
-      "path": "/گالری.html",
-      "views": 14
+      "path": "/وبلاگ/قانون-10-درصد.html",
+      "views": 10
     }
   ],
   "channels": [
     {
       "channel": "Organic Search",
-      "sessions": "53"
-    },
-    {
-      "channel": "Direct",
-      "sessions": "41"
+      "sessions": "52"
     },
     {
       "channel": "Organic Social",
-      "sessions": "41"
+      "sessions": "38"
+    },
+    {
+      "channel": "Direct",
+      "sessions": "31"
     },
     {
       "channel": "Unassigned",
       "sessions": "2"
     }
   ],
-  "activeUsers": 87,
-  "totalUsers": 89,
+  "activeUsers": 81,
+  "totalUsers": 83,
   "geography": {
     "countries": [
       {
         "country": "Iran",
-        "activeUsers": 33,
-        "sessions": 44
+        "activeUsers": 29,
+        "sessions": 33
       },
       {
         "country": "United States",
@@ -496,7 +489,7 @@
       {
         "country": "Germany",
         "activeUsers": 14,
-        "sessions": 49
+        "sessions": 48
       },
       {
         "country": "Netherlands",
@@ -512,11 +505,6 @@
         "country": "Türkiye",
         "activeUsers": 3,
         "sessions": 3
-      },
-      {
-        "country": "Canada",
-        "activeUsers": 2,
-        "sessions": 2
       },
       {
         "country": "China",
@@ -557,14 +545,19 @@
         "country": "Russia",
         "activeUsers": 1,
         "sessions": 1
+      },
+      {
+        "country": "Spain",
+        "activeUsers": 1,
+        "sessions": 1
       }
     ],
     "cities": [
       {
         "country": "Iran",
         "city": "Tehran",
-        "activeUsers": 29,
-        "sessions": 38
+        "activeUsers": 25,
+        "sessions": 28
       },
       {
         "country": "Germany",
@@ -586,12 +579,6 @@
       },
       {
         "country": "Germany",
-        "city": "Eisenach",
-        "activeUsers": 2,
-        "sessions": 2
-      },
-      {
-        "country": "Germany",
         "city": "Essen",
         "activeUsers": 2,
         "sessions": 3
@@ -601,12 +588,6 @@
         "city": "Munster",
         "activeUsers": 2,
         "sessions": 2
-      },
-      {
-        "country": "Germany",
-        "city": "Sylt",
-        "activeUsers": 2,
-        "sessions": 3
       },
       {
         "country": "Netherlands",
@@ -631,6 +612,12 @@
         "city": "Forest City",
         "activeUsers": 2,
         "sessions": 2
+      },
+      {
+        "country": "Australia",
+        "city": "Sydney",
+        "activeUsers": 1,
+        "sessions": 1
       }
     ]
   },
@@ -638,15 +625,15 @@
   "trafficSources": [
     {
       "sourceMedium": "google / organic",
-      "sessions": 52
+      "sessions": 51
     },
     {
       "sourceMedium": "(direct) / (none)",
-      "sessions": 41
+      "sessions": 31
     },
     {
       "sourceMedium": "ig / social",
-      "sessions": 31
+      "sessions": 28
     },
     {
       "sourceMedium": "facebook.com / referral",
@@ -686,8 +673,8 @@
   "entryPages": [
     {
       "landingPage": "/index.html",
-      "sessions": 99,
-      "bounceRate": 0.37373737373737376
+      "sessions": 89,
+      "bounceRate": 0.39325842696629215
     },
     {
       "landingPage": "/کلاس-ها.html",
@@ -695,13 +682,13 @@
       "bounceRate": 0.45454545454545453
     },
     {
-      "landingPage": "(not set)",
+      "landingPage": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
       "sessions": 5,
       "bounceRate": 1
     },
     {
-      "landingPage": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
-      "sessions": 5,
+      "landingPage": "(not set)",
+      "sessions": 3,
       "bounceRate": 1
     },
     {
@@ -720,17 +707,17 @@
       "bounceRate": 0
     },
     {
-      "landingPage": "/وبلاگ.html",
-      "sessions": 2,
-      "bounceRate": 0.5
-    },
-    {
       "landingPage": "/کلاس-ها/مربیگری-اختصاصی.html",
       "sessions": 2,
       "bounceRate": 0
     },
     {
       "landingPage": "/درباره-ما.html",
+      "sessions": 1,
+      "bounceRate": 1
+    },
+    {
+      "landingPage": "/وبلاگ.html",
       "sessions": 1,
       "bounceRate": 1
     },
@@ -743,11 +730,6 @@
       "landingPage": "/وبلاگ/تغذیه-دوندگان.html",
       "sessions": 1,
       "bounceRate": 0
-    },
-    {
-      "landingPage": "/کلاس-ها/برنامه-تغذیه.html",
-      "sessions": 1,
-      "bounceRate": 1
     },
     {
       "landingPage": "/کلاس-ها/کلاس-های-غیرحضوری-داخل-ایران.html",
