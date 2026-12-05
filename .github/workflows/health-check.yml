@@ -1,0 +1,63 @@
+name: Health Check
+
+on:
+  schedule:
+    # 06:07 Europe/Berlin (CET, UTC+1) — Germany stays on CET until late March,
+    # so this stays correct for the whole monitoring window without DST math.
+    - cron: '7 5 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check key pages are up and look right
+        run: |
+          set -u
+          BASE="https://iranrunners.com"
+          declare -A PAGES=(
+            ["/"]="ایران رانرز"
+            ["/کلاس-ها.html"]="کلاس"
+            ["/وبلاگ.html"]="وبلاگ"
+            ["/گالری.html"]="گالری"
+            ["/مربیان.html"]="مربی"
+            ["/sitemap.xml"]="<urlset"
+            ["/robots.txt"]="Sitemap"
+          )
+
+          failures=()
+
+          for path in "${!PAGES[@]}"; do
+            url="${BASE}${path}"
+            marker="${PAGES[$path]}"
+            echo "Checking: $url"
+
+            body_file=$(mktemp)
+            http_code=$(curl -s -o "$body_file" -w "%{http_code}" \
+              --max-time 15 --retry 3 --retry-delay 5 --retry-connrefused \
+              "$url" || echo "000")
+
+            if [ "$http_code" != "200" ]; then
+              failures+=("$path -> HTTP $http_code")
+              echo "  FAIL: HTTP $http_code"
+              rm -f "$body_file"
+              continue
+            fi
+
+            if ! grep -q "$marker" "$body_file"; then
+              failures+=("$path -> HTTP 200 but missing expected content ('$marker')")
+              echo "  FAIL: 200 but content marker not found"
+            else
+              echo "  OK"
+            fi
+            rm -f "$body_file"
+          done
+
+          echo ""
+          if [ "${#failures[@]}" -gt 0 ]; then
+            echo "HEALTH CHECK FAILED:"
+            printf ' - %s\n' "${failures[@]}"
+            exit 1
+          fi
+
+          echo "All checks passed."
