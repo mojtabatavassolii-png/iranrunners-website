@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T09:44:56.942Z",
-  "startDate": "2026-11-07",
-  "endDate": "2026-12-04",
+  "generatedAt": "2026-12-08T02:56:12.543Z",
+  "startDate": "2026-11-08",
+  "endDate": "2026-12-05",
   "indexStatus": {
     "indexed": 23,
     "pending": 0,
@@ -93,9 +93,9 @@
       "url": "/وبلاگ/درد-زانوی-دونده.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 13,
       "ctr": 0,
-      "position": 63.2,
+      "position": 59.38461538461539,
       "views": 18
     },
     {
@@ -120,9 +120,9 @@
       "url": "/وبلاگ/قانون-10-درصد.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 10,
+      "position": 9.25,
       "views": 10
     },
     {
@@ -138,27 +138,27 @@
       "url": "/وبلاگ/شروع-دویدن-برای-مبتدیان.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 15,
       "ctr": 0,
-      "position": 7.875,
+      "position": 8.133333333333333,
       "views": 14
     },
     {
       "url": "/وبلاگ/تغذیه-دوندگان.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 11,
       "ctr": 0,
-      "position": 7.583333333333333,
+      "position": 7.454545454545454,
       "views": 16
     },
     {
       "url": "/درباره-ما.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.538461538461538,
+      "position": 6.7272727272727275,
       "views": 4
     },
     {
@@ -177,42 +177,42 @@
       "impressions": 10,
       "ctr": 0,
       "position": 3.6,
-      "views": 67
+      "views": 66
     },
     {
       "url": "/مربیان.html",
       "coverageState": "Submitted and indexed",
       "clicks": 2,
-      "impressions": 26,
-      "ctr": 0.07692307692307693,
-      "position": 8.923076923076923,
+      "impressions": 27,
+      "ctr": 0.07407407407407407,
+      "position": 9.407407407407407,
       "views": 18
     },
     {
       "url": "/گالری.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 19,
       "ctr": 0,
-      "position": 6.35,
+      "position": 6.526315789473684,
       "views": 9
     },
     {
       "url": "/",
       "coverageState": "Submitted and indexed",
-      "clicks": 12,
-      "impressions": 49,
-      "ctr": 0.24489795918367346,
-      "position": 4.755102040816327,
-      "views": 136
+      "clicks": 11,
+      "impressions": 51,
+      "ctr": 0.21568627450980393,
+      "position": 4.882352941176471,
+      "views": 133
     },
     {
       "url": "/محاسبه-گر-پیس.html",
       "coverageState": "Submitted and indexed",
       "clicks": 2,
-      "impressions": 31,
-      "ctr": 0.06451612903225806,
-      "position": 7.032258064516129,
+      "impressions": 28,
+      "ctr": 0.07142857142857142,
+      "position": 7.214285714285714,
       "views": 7
     }
   ],
@@ -227,9 +227,9 @@
     {
       "query": "زانوی دونده",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0,
-      "position": 76.41666666666667
+      "position": 74.1
     },
     {
       "query": "قبل دویدن چی بخوریم",
@@ -244,16 +244,17 @@
       "impressions": 2,
       "ctr": 0,
       "position": 17
+    },
+    {
+      "query": "مربی دو میدانی",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 22
     }
   ],
   "indexTasks": [],
   "daily": [
-    {
-      "date": "20261107",
-      "sessions": 5,
-      "activeUsers": 3,
-      "pageViews": 10
-    },
     {
       "date": "20261108",
       "sessions": 6,
@@ -403,16 +404,22 @@
       "sessions": 2,
       "activeUsers": 2,
       "pageViews": 5
+    },
+    {
+      "date": "20261205",
+      "sessions": 2,
+      "activeUsers": 2,
+      "pageViews": 6
     }
   ],
   "topPages": [
     {
       "path": "/index.html",
-      "views": 136
+      "views": 133
     },
     {
       "path": "/کلاس-ها.html",
-      "views": 67
+      "views": 66
     },
     {
       "path": "/وبلاگ.html",
@@ -450,11 +457,11 @@
   "channels": [
     {
       "channel": "Organic Search",
-      "sessions": "42"
+      "sessions": "40"
     },
     {
       "channel": "Organic Social",
-      "sessions": "38"
+      "sessions": "37"
     },
     {
       "channel": "Direct",
@@ -465,14 +472,14 @@
       "sessions": "2"
     }
   ],
-  "activeUsers": 78,
-  "totalUsers": 82,
+  "activeUsers": 76,
+  "totalUsers": 79,
   "geography": {
     "countries": [
       {
         "country": "Iran",
-        "activeUsers": 28,
-        "sessions": 34
+        "activeUsers": 27,
+        "sessions": 33
       },
       {
         "country": "United States",
@@ -482,15 +489,15 @@
       {
         "country": "Germany",
         "activeUsers": 13,
-        "sessions": 39
-      },
-      {
-        "country": "Netherlands",
-        "activeUsers": 4,
-        "sessions": 4
+        "sessions": 38
       },
       {
         "country": "Azerbaijan",
+        "activeUsers": 3,
+        "sessions": 3
+      },
+      {
+        "country": "Netherlands",
         "activeUsers": 3,
         "sessions": 3
       },
@@ -549,8 +556,8 @@
       {
         "country": "Iran",
         "city": "Tehran",
-        "activeUsers": 24,
-        "sessions": 29
+        "activeUsers": 23,
+        "sessions": 28
       },
       {
         "country": "United States",
@@ -612,7 +619,7 @@
   "trafficSources": [
     {
       "sourceMedium": "google / organic",
-      "sessions": 41
+      "sessions": 39
     },
     {
       "sourceMedium": "(direct) / (none)",
@@ -620,7 +627,7 @@
     },
     {
       "sourceMedium": "ig / social",
-      "sessions": 28
+      "sessions": 27
     },
     {
       "sourceMedium": "facebook.com / referral",
@@ -660,8 +667,8 @@
   "entryPages": [
     {
       "landingPage": "/index.html",
-      "sessions": 79,
-      "bounceRate": 0.45569620253164556
+      "sessions": 76,
+      "bounceRate": 0.4473684210526316
     },
     {
       "landingPage": "/کلاس-ها.html",
