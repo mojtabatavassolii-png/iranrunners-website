@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T22:43:29.612Z",
-  "startDate": "2026-11-18",
-  "endDate": "2026-12-15",
+  "generatedAt": "2026-12-19T06:07:45.531Z",
+  "startDate": "2026-11-19",
+  "endDate": "2026-12-16",
   "indexStatus": {
     "indexed": 23,
     "pending": 0,
@@ -147,10 +147,10 @@
       "url": "/وبلاگ/تغذیه-دوندگان.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 9,
-      "views": 13
+      "position": 9.333333333333334,
+      "views": 14
     },
     {
       "url": "/درباره-ما.html",
@@ -168,7 +168,7 @@
       "impressions": 1,
       "ctr": 0,
       "position": 6,
-      "views": 29
+      "views": 30
     },
     {
       "url": "/کلاس-ها.html",
@@ -203,8 +203,8 @@
       "clicks": 14,
       "impressions": 43,
       "ctr": 0.32558139534883723,
-      "position": 4.232558139534884,
-      "views": 115
+      "position": 4.279069767441861,
+      "views": 120
     },
     {
       "url": "/محاسبه-گر-پیس.html",
@@ -236,7 +236,7 @@
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 6.333333333333333
+      "position": 7
     },
     {
       "query": "محاسبه پیس دویدن",
@@ -255,12 +255,6 @@
   ],
   "indexTasks": [],
   "daily": [
-    {
-      "date": "20261118",
-      "sessions": 1,
-      "activeUsers": 1,
-      "pageViews": 1
-    },
     {
       "date": "20261119",
       "sessions": 5,
@@ -410,12 +404,18 @@
       "sessions": 3,
       "activeUsers": 3,
       "pageViews": 4
+    },
+    {
+      "date": "20261216",
+      "sessions": 1,
+      "activeUsers": 1,
+      "pageViews": 8
     }
   ],
   "topPages": [
     {
       "path": "/index.html",
-      "views": 115
+      "views": 120
     },
     {
       "path": "/کلاس-ها.html",
@@ -423,7 +423,7 @@
     },
     {
       "path": "/وبلاگ.html",
-      "views": 29
+      "views": 30
     },
     {
       "path": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
@@ -443,7 +443,7 @@
     },
     {
       "path": "/وبلاگ/تغذیه-دوندگان.html",
-      "views": 13
+      "views": 14
     },
     {
       "path": "/وبلاگ/شروع-دویدن-برای-مبتدیان.html",
@@ -457,11 +457,11 @@
   "channels": [
     {
       "channel": "Organic Search",
-      "sessions": "37"
+      "sessions": "38"
     },
     {
       "channel": "Direct",
-      "sessions": "31"
+      "sessions": "30"
     },
     {
       "channel": "Organic Social",
@@ -542,7 +542,7 @@
         "country": "Iran",
         "city": "Tehran",
         "activeUsers": 27,
-        "sessions": 37
+        "sessions": 38
       },
       {
         "country": "United States",
@@ -610,11 +610,11 @@
   "trafficSources": [
     {
       "sourceMedium": "google / organic",
-      "sessions": 37
+      "sessions": 38
     },
     {
       "sourceMedium": "(direct) / (none)",
-      "sessions": 31
+      "sessions": 30
     },
     {
       "sourceMedium": "ig / social",
@@ -655,7 +655,7 @@
     {
       "landingPage": "/index.html",
       "sessions": 64,
-      "bounceRate": 0.375
+      "bounceRate": 0.359375
     },
     {
       "landingPage": "/کلاس-ها.html",
