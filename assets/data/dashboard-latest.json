@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:36:32.048Z",
+  "generatedAt": "2026-12-19T22:03:13.940Z",
   "startDate": "2026-11-19",
   "endDate": "2026-12-16",
   "indexStatus": {
@@ -647,13 +647,8 @@
   ],
   "trafficSourcesError": null,
   "realtime": {
-    "activeUsers": 1,
-    "byCountry": [
-      {
-        "country": "Iran",
-        "activeUsers": 1
-      }
-    ]
+    "activeUsers": 0,
+    "byCountry": []
   },
   "realtimeError": null,
   "entryPages": [
