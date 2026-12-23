@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T23:48:06.109Z",
-  "startDate": "2026-11-22",
-  "endDate": "2026-12-19",
+  "generatedAt": "2026-12-23T07:10:40.485Z",
+  "startDate": "2026-11-23",
+  "endDate": "2026-12-20",
   "indexStatus": {
     "indexed": 23,
     "pending": 0,
@@ -33,7 +33,7 @@
       "impressions": 2,
       "ctr": 0,
       "position": 6.5,
-      "views": 25
+      "views": 22
     },
     {
       "url": "/کلاس-ها/برنامه-تغذیه.html",
@@ -47,10 +47,10 @@
     {
       "url": "/کلاس-ها/کلاس-های-غیرحضوری-داخل-ایران.html",
       "coverageState": "Submitted and indexed",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "position": null,
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 1,
       "views": 9
     },
     {
@@ -129,9 +129,9 @@
       "url": "/وبلاگ/ریکاوری-فعال-یا-استراحت-کامل.html",
       "coverageState": "Submitted and indexed",
       "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 3,
+      "impressions": 3,
+      "ctr": 0.3333333333333333,
+      "position": 3.6666666666666665,
       "views": 0
     },
     {
@@ -150,15 +150,15 @@
       "impressions": 3,
       "ctr": 0,
       "position": 9.333333333333334,
-      "views": 3
+      "views": 4
     },
     {
       "url": "/درباره-ما.html",
       "coverageState": "Submitted and indexed",
-      "clicks": 0,
-      "impressions": 13,
-      "ctr": 0,
-      "position": 5.846153846153846,
+      "clicks": 1,
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 5.2,
       "views": 3
     },
     {
@@ -173,46 +173,46 @@
     {
       "url": "/کلاس-ها.html",
       "coverageState": "Submitted and indexed",
-      "clicks": 0,
-      "impressions": 5,
-      "ctr": 0,
-      "position": 10.2,
-      "views": 47
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 8.428571428571429,
+      "views": 42
     },
     {
       "url": "/مربیان.html",
       "coverageState": "Submitted and indexed",
       "clicks": 3,
-      "impressions": 27,
-      "ctr": 0.1111111111111111,
-      "position": 10.222222222222221,
-      "views": 19
+      "impressions": 30,
+      "ctr": 0.1,
+      "position": 9.566666666666666,
+      "views": 18
     },
     {
       "url": "/گالری.html",
       "coverageState": "Submitted and indexed",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 5.6,
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 4.833333333333334,
       "views": 5
     },
     {
       "url": "/",
       "coverageState": "Submitted and indexed",
-      "clicks": 13,
-      "impressions": 40,
-      "ctr": 0.325,
-      "position": 4.6,
-      "views": 93
+      "clicks": 15,
+      "impressions": 44,
+      "ctr": 0.3409090909090909,
+      "position": 4.636363636363637,
+      "views": 87
     },
     {
       "url": "/محاسبه-گر-پیس.html",
       "coverageState": "Submitted and indexed",
       "clicks": 1,
-      "impressions": 25,
-      "ctr": 0.04,
-      "position": 8.879999999999999,
+      "impressions": 27,
+      "ctr": 0.037037037037037035,
+      "position": 8.962962962962962,
       "views": 5
     }
   ],
@@ -220,7 +220,7 @@
     {
       "query": "iran running",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
       "position": 7
     },
@@ -234,9 +234,9 @@
     {
       "query": "runners",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 5
+      "position": 6.5
     },
     {
       "query": "رانرز",
@@ -262,12 +262,6 @@
   ],
   "indexTasks": [],
   "daily": [
-    {
-      "date": "20261122",
-      "sessions": 4,
-      "activeUsers": 4,
-      "pageViews": 15
-    },
     {
       "date": "20261123",
       "sessions": 5,
@@ -423,24 +417,30 @@
       "sessions": 1,
       "activeUsers": 1,
       "pageViews": 7
+    },
+    {
+      "date": "20261220",
+      "sessions": 1,
+      "activeUsers": 1,
+      "pageViews": 1
     }
   ],
   "topPages": [
     {
       "path": "/index.html",
-      "views": 93
+      "views": 87
     },
     {
       "path": "/کلاس-ها.html",
-      "views": 47
+      "views": 42
     },
     {
       "path": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
-      "views": 25
+      "views": 22
     },
     {
       "path": "/مربیان.html",
-      "views": 19
+      "views": 18
     },
     {
       "path": "/کلاس-ها/کلاس-های-غیرحضوری-داخل-ایران.html",
@@ -459,34 +459,34 @@
       "views": 5
     },
     {
-      "path": "/درباره-ما.html",
-      "views": 3
+      "path": "/وبلاگ/تغذیه-دوندگان.html",
+      "views": 4
     },
     {
-      "path": "/وبلاگ/تغذیه-دوندگان.html",
+      "path": "/درباره-ما.html",
       "views": 3
     }
   ],
   "channels": [
     {
-      "channel": "Direct",
+      "channel": "Organic Search",
       "sessions": "33"
     },
     {
-      "channel": "Organic Search",
-      "sessions": "32"
+      "channel": "Direct",
+      "sessions": "31"
     },
     {
       "channel": "Organic Social",
-      "sessions": "32"
+      "sessions": "30"
     },
     {
       "channel": "Unassigned",
       "sessions": "1"
     }
   ],
-  "activeUsers": 75,
-  "totalUsers": 76,
+  "activeUsers": 72,
+  "totalUsers": 74,
   "geography": {
     "countries": [
       {
@@ -496,8 +496,8 @@
       },
       {
         "country": "United States",
-        "activeUsers": 21,
-        "sessions": 21
+        "activeUsers": 20,
+        "sessions": 20
       },
       {
         "country": "Germany",
@@ -506,11 +506,6 @@
       },
       {
         "country": "China",
-        "activeUsers": 2,
-        "sessions": 2
-      },
-      {
-        "country": "Hong Kong",
         "activeUsers": 2,
         "sessions": 2
       },
@@ -525,7 +520,7 @@
         "sessions": 1
       },
       {
-        "country": "Finland",
+        "country": "Hong Kong",
         "activeUsers": 1,
         "sessions": 1
       },
@@ -616,22 +611,34 @@
         "city": "Greifswald",
         "activeUsers": 1,
         "sessions": 1
+      },
+      {
+        "country": "Germany",
+        "city": "Heidelberg",
+        "activeUsers": 1,
+        "sessions": 1
+      },
+      {
+        "country": "Germany",
+        "city": "Koblenz",
+        "activeUsers": 1,
+        "sessions": 1
       }
     ]
   },
   "geographyError": null,
   "trafficSources": [
     {
-      "sourceMedium": "(direct) / (none)",
-      "sessions": 33
-    },
-    {
       "sourceMedium": "google / organic",
       "sessions": 32
     },
     {
+      "sourceMedium": "(direct) / (none)",
+      "sessions": 31
+    },
+    {
       "sourceMedium": "ig / social",
-      "sessions": 25
+      "sessions": 24
     },
     {
       "sourceMedium": "m.facebook.com / referral",
@@ -646,7 +653,7 @@
       "sessions": 1
     },
     {
-      "sourceMedium": "l.instagram.com / referral",
+      "sourceMedium": "bing / organic",
       "sessions": 1
     },
     {
@@ -663,8 +670,8 @@
   "entryPages": [
     {
       "landingPage": "/index.html",
-      "sessions": 68,
-      "bounceRate": 0.35294117647058826
+      "sessions": 65,
+      "bounceRate": 0.35384615384615387
     },
     {
       "landingPage": "/مربیان.html",
@@ -672,17 +679,22 @@
       "bounceRate": 0.42857142857142855
     },
     {
-      "landingPage": "/کلاس-ها.html",
-      "sessions": 5,
-      "bounceRate": 0.4
-    },
-    {
       "landingPage": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
       "sessions": 5,
       "bounceRate": 1
     },
     {
+      "landingPage": "/کلاس-ها.html",
+      "sessions": 4,
+      "bounceRate": 0.5
+    },
+    {
       "landingPage": "/محاسبه-گر-پیس.html",
+      "sessions": 2,
+      "bounceRate": 0.5
+    },
+    {
+      "landingPage": "/وبلاگ/تغذیه-دوندگان.html",
       "sessions": 2,
       "bounceRate": 0.5
     },
@@ -703,11 +715,6 @@
     },
     {
       "landingPage": "/وبلاگ/آماده-سازی-ماراتن.html",
-      "sessions": 1,
-      "bounceRate": 0
-    },
-    {
-      "landingPage": "/وبلاگ/تغذیه-دوندگان.html",
       "sessions": 1,
       "bounceRate": 0
     },
