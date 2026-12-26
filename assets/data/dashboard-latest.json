@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T19:16:48.380Z",
-  "startDate": "2026-11-25",
-  "endDate": "2026-12-22",
+  "generatedAt": "2026-12-26T07:12:29.272Z",
+  "startDate": "2026-11-26",
+  "endDate": "2026-12-23",
   "indexStatus": {
     "indexed": 23,
     "pending": 0,
@@ -20,11 +20,11 @@
     {
       "url": "/کلاس-ها/کلاس-های-غیرحضوری-خارج-از-ایران.html",
       "coverageState": "Submitted and indexed",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 1,
-      "position": 8,
-      "views": 10
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": 0,
+      "position": null,
+      "views": 9
     },
     {
       "url": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
@@ -33,7 +33,7 @@
       "impressions": 2,
       "ctr": 0,
       "position": 6.5,
-      "views": 17
+      "views": 18
     },
     {
       "url": "/کلاس-ها/برنامه-تغذیه.html",
@@ -177,15 +177,15 @@
       "impressions": 6,
       "ctr": 0.16666666666666666,
       "position": 8.833333333333332,
-      "views": 39
+      "views": 38
     },
     {
       "url": "/مربیان.html",
       "coverageState": "Submitted and indexed",
       "clicks": 3,
-      "impressions": 33,
-      "ctr": 0.09090909090909091,
-      "position": 9.06060606060606,
+      "impressions": 37,
+      "ctr": 0.08108108108108109,
+      "position": 9.35135135135135,
       "views": 17
     },
     {
@@ -200,19 +200,19 @@
     {
       "url": "/",
       "coverageState": "Submitted and indexed",
-      "clicks": 14,
-      "impressions": 50,
-      "ctr": 0.28,
-      "position": 4.5600000000000005,
-      "views": 89
+      "clicks": 13,
+      "impressions": 48,
+      "ctr": 0.2708333333333333,
+      "position": 4.791666666666666,
+      "views": 88
     },
     {
       "url": "/محاسبه-گر-پیس.html",
       "coverageState": "Submitted and indexed",
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 0.037037037037037035,
-      "position": 8.74074074074074,
+      "impressions": 29,
+      "ctr": 0.034482758620689655,
+      "position": 8.413793103448276,
       "views": 5
     }
   ],
@@ -234,9 +234,9 @@
     {
       "query": "runners",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6.5
+      "position": 6.666666666666667
     },
     {
       "query": "آنلاین باشه",
@@ -248,7 +248,14 @@
     {
       "query": "رانرز",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 6.333333333333333
+    },
+    {
+      "query": "ماراتن ایران",
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 9
     },
@@ -269,12 +276,6 @@
   ],
   "indexTasks": [],
   "daily": [
-    {
-      "date": "20261125",
-      "sessions": 4,
-      "activeUsers": 4,
-      "pageViews": 7
-    },
     {
       "date": "20261126",
       "sessions": 3,
@@ -430,28 +431,34 @@
       "sessions": 18,
       "activeUsers": 16,
       "pageViews": 24
+    },
+    {
+      "date": "20261223",
+      "sessions": 3,
+      "activeUsers": 3,
+      "pageViews": 5
     }
   ],
   "topPages": [
     {
       "path": "/index.html",
-      "views": 89
+      "views": 88
     },
     {
       "path": "/کلاس-ها.html",
-      "views": 39
+      "views": 38
+    },
+    {
+      "path": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
+      "views": 18
     },
     {
       "path": "/مربیان.html",
       "views": 17
     },
     {
-      "path": "/کلاس-ها/کلاس-های-حضوری-پارک-پردیسان.html",
-      "views": 17
-    },
-    {
       "path": "/کلاس-ها/کلاس-های-غیرحضوری-خارج-از-ایران.html",
-      "views": 10
+      "views": 9
     },
     {
       "path": "/کلاس-ها/کلاس-های-غیرحضوری-داخل-ایران.html",
@@ -477,39 +484,39 @@
   "channels": [
     {
       "channel": "Direct",
-      "sessions": "48"
+      "sessions": "50"
     },
     {
       "channel": "Organic Search",
-      "sessions": "32"
+      "sessions": "31"
     },
     {
       "channel": "Organic Social",
-      "sessions": "24"
+      "sessions": "22"
     },
     {
       "channel": "Unassigned",
       "sessions": "1"
     }
   ],
-  "activeUsers": 83,
-  "totalUsers": 84,
+  "activeUsers": 82,
+  "totalUsers": 83,
   "geography": {
     "countries": [
       {
         "country": "Iran",
-        "activeUsers": 34,
-        "sessions": 45
+        "activeUsers": 32,
+        "sessions": 43
       },
       {
         "country": "United States",
-        "activeUsers": 20,
-        "sessions": 20
+        "activeUsers": 21,
+        "sessions": 21
       },
       {
         "country": "Germany",
-        "activeUsers": 12,
-        "sessions": 18
+        "activeUsers": 13,
+        "sessions": 19
       },
       {
         "country": "China",
@@ -552,17 +559,7 @@
         "sessions": 1
       },
       {
-        "country": "Netherlands",
-        "activeUsers": 1,
-        "sessions": 1
-      },
-      {
         "country": "Russia",
-        "activeUsers": 1,
-        "sessions": 1
-      },
-      {
-        "country": "Spain",
         "activeUsers": 1,
         "sessions": 1
       },
@@ -576,12 +573,18 @@
       {
         "country": "Iran",
         "city": "Tehran",
-        "activeUsers": 28,
-        "sessions": 39
+        "activeUsers": 26,
+        "sessions": 37
       },
       {
         "country": "China",
         "city": "Shanghai",
+        "activeUsers": 3,
+        "sessions": 3
+      },
+      {
+        "country": "Germany",
+        "city": "Frankfurt am Main",
         "activeUsers": 3,
         "sessions": 3
       },
@@ -604,20 +607,8 @@
         "sessions": 2
       },
       {
-        "country": "Germany",
-        "city": "Frankfurt am Main",
-        "activeUsers": 2,
-        "sessions": 2
-      },
-      {
         "country": "Iran",
         "city": "Isfahan",
-        "activeUsers": 2,
-        "sessions": 2
-      },
-      {
-        "country": "Iran",
-        "city": "Shiraz",
         "activeUsers": 2,
         "sessions": 2
       },
@@ -645,15 +636,15 @@
   "trafficSources": [
     {
       "sourceMedium": "(direct) / (none)",
-      "sessions": 48
+      "sessions": 50
     },
     {
       "sourceMedium": "google / organic",
-      "sessions": 31
+      "sessions": 30
     },
     {
       "sourceMedium": "ig / social",
-      "sessions": 18
+      "sessions": 16
     },
     {
       "sourceMedium": "m.facebook.com / referral",
@@ -686,7 +677,7 @@
     {
       "landingPage": "/index.html",
       "sessions": 65,
-      "bounceRate": 0.4307692307692308
+      "bounceRate": 0.4461538461538462
     },
     {
       "landingPage": "/مربیان.html",
@@ -695,8 +686,8 @@
     },
     {
       "landingPage": "/کلاس-ها/کلاس-های-غیرحضوری-خارج-از-ایران.html",
-      "sessions": 8,
-      "bounceRate": 0.625
+      "sessions": 7,
+      "bounceRate": 0.7142857142857143
     },
     {
       "landingPage": "/کلاس-ها.html",
