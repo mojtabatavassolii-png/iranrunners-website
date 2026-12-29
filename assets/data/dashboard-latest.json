@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:15:26.425Z",
+  "generatedAt": "2026-12-29T20:44:51.221Z",
   "startDate": "2026-11-29",
   "endDate": "2026-12-26",
   "indexStatus": {
@@ -689,8 +689,13 @@
   ],
   "trafficSourcesError": null,
   "realtime": {
-    "activeUsers": 0,
-    "byCountry": []
+    "activeUsers": 1,
+    "byCountry": [
+      {
+        "country": "Germany",
+        "activeUsers": 1
+      }
+    ]
   },
   "realtimeError": null,
   "entryPages": [
