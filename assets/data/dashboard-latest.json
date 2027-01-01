@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T20:29:56.847Z",
-  "startDate": "2026-12-01",
-  "endDate": "2026-12-28",
+  "generatedAt": "2027-01-01T08:08:22.388Z",
+  "startDate": "2026-12-02",
+  "endDate": "2026-12-29",
   "indexStatus": {
     "indexed": 23,
     "pending": 0,
@@ -102,9 +102,9 @@
       "url": "/وبلاگ/دویدن-در-هوای-آلوده.html",
       "coverageState": "Submitted and indexed",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 17,
       "ctr": 0,
-      "position": 7,
+      "position": 7.352941176470588,
       "views": 0
     },
     {
@@ -159,7 +159,7 @@
       "impressions": 14,
       "ctr": 0.07142857142857142,
       "position": 4.571428571428571,
-      "views": 5
+      "views": 4
     },
     {
       "url": "/وبلاگ.html",
@@ -168,7 +168,7 @@
       "impressions": 1,
       "ctr": 0,
       "position": 6,
-      "views": 3
+      "views": 2
     },
     {
       "url": "/کلاس-ها.html",
@@ -183,9 +183,9 @@
       "url": "/مربیان.html",
       "coverageState": "Submitted and indexed",
       "clicks": 3,
-      "impressions": 40,
-      "ctr": 0.075,
-      "position": 8.725,
+      "impressions": 42,
+      "ctr": 0.07142857142857142,
+      "position": 7.904761904761905,
       "views": 17
     },
     {
@@ -201,10 +201,10 @@
       "url": "/",
       "coverageState": "Submitted and indexed",
       "clicks": 13,
-      "impressions": 61,
-      "ctr": 0.21311475409836064,
-      "position": 4.950819672131148,
-      "views": 91
+      "impressions": 62,
+      "ctr": 0.20967741935483872,
+      "position": 4.903225806451613,
+      "views": 90
     },
     {
       "url": "/محاسبه-گر-پیس.html",
@@ -248,9 +248,9 @@
     {
       "query": "رانرز",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6.333333333333333
+      "position": 5.25
     },
     {
       "query": "ماراتن ایران",
@@ -279,16 +279,17 @@
       "impressions": 1,
       "ctr": 0,
       "position": 22
+    },
+    {
+      "query": "مربیگری دو و میدانی",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 3
     }
   ],
   "indexTasks": [],
   "daily": [
-    {
-      "date": "20261201",
-      "sessions": 1,
-      "activeUsers": 1,
-      "pageViews": 6
-    },
     {
       "date": "20261202",
       "sessions": 2,
@@ -444,12 +445,18 @@
       "sessions": 7,
       "activeUsers": 6,
       "pageViews": 10
+    },
+    {
+      "date": "20261229",
+      "sessions": 2,
+      "activeUsers": 2,
+      "pageViews": 3
     }
   ],
   "topPages": [
     {
       "path": "/index.html",
-      "views": 91
+      "views": 90
     },
     {
       "path": "/کلاس-ها.html",
@@ -473,18 +480,18 @@
     },
     {
       "path": "/درباره-ما.html",
-      "views": 5
+      "views": 4
     },
     {
       "path": "/وبلاگ/تغذیه-دوندگان.html",
       "views": 4
     },
     {
-      "path": "/وبلاگ.html",
+      "path": "/گالری.html",
       "views": 3
     },
     {
-      "path": "/گالری.html",
+      "path": "/گالری/مسابقه-10-کیلومتر-تهران-کلاب.html",
       "views": 3
     }
   ],
@@ -495,7 +502,7 @@
     },
     {
       "channel": "Organic Social",
-      "sessions": "30"
+      "sessions": "31"
     },
     {
       "channel": "Organic Search",
@@ -510,14 +517,14 @@
       "sessions": "1"
     }
   ],
-  "activeUsers": 85,
-  "totalUsers": 86,
+  "activeUsers": 86,
+  "totalUsers": 87,
   "geography": {
     "countries": [
       {
         "country": "Iran",
-        "activeUsers": 33,
-        "sessions": 45
+        "activeUsers": 34,
+        "sessions": 46
       },
       {
         "country": "United States",
@@ -589,8 +596,8 @@
       {
         "country": "Iran",
         "city": "Tehran",
-        "activeUsers": 28,
-        "sessions": 40
+        "activeUsers": 29,
+        "sessions": 41
       },
       {
         "country": "United States",
@@ -660,7 +667,7 @@
     },
     {
       "sourceMedium": "ig / social",
-      "sessions": 23
+      "sessions": 24
     },
     {
       "sourceMedium": "m.facebook.com / referral",
@@ -696,8 +703,8 @@
   "entryPages": [
     {
       "landingPage": "/index.html",
-      "sessions": 67,
-      "bounceRate": 0.40298507462686567
+      "sessions": 68,
+      "bounceRate": 0.4117647058823529
     },
     {
       "landingPage": "/مربیان.html",
